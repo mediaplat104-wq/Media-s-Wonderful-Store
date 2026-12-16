@@ -1,0 +1,8 @@
+{
+  "name": "Velo Browser",
+  "description": "Modern customizable web browser application with multi-tab browsing, 8 homepage page styles, privacy controls, and full personalization settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
